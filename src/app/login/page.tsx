@@ -10,6 +10,7 @@ import { ErrorInterface } from "../register/page";
 import { useDispatch, useSelector } from "react-redux";
 import { AppDispatch, RootState } from "@/src/store";
 import { addUser } from "@/src/store/slices/userSlice";
+import { API_URL } from "@/src/libs/config";
 import Image from "next/image";
 const loginSchema = z.object({
   email: z.string().email("Invalid Email"),
@@ -62,7 +63,7 @@ const Page = () => {
   const user = useSelector((state: RootState) => state.userSlice);
   console.log("user", user);
   const handleGoogleLogin = () =>{
-    window.location.href="http://localhost:5000/v1/auth/google/auth"
+    window.location.href=`${API_URL}/v1/auth/google/auth`
   }
   return (
     <div className="flex justify-center items-center w-full h-screen bg-white">

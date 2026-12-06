@@ -3,9 +3,10 @@ import type { BaseQueryFn, FetchArgs, FetchBaseQueryError } from "@reduxjs/toolk
 import { useDispatch } from "react-redux"
 import { removeUser } from "../store/slices/userSlice"
 import { Dispatch } from "@reduxjs/toolkit"
+import { API_URL } from "../libs/config"
 
 export const baseQuery = fetchBaseQuery({
-    baseUrl:"http://localhost:5000/v1",
+    baseUrl:`${API_URL}/v1`,
     credentials:"include"
 })
 export const baseQueryWithReAuth: BaseQueryFn<string | FetchArgs, unknown, FetchBaseQueryError> = async (arg,api,extraOption) =>{
