@@ -13,7 +13,7 @@ const AuthLoader = ({ children }: { children: React.ReactNode }) => {
     const isPublicRoute = ['/login', '/register'].includes(pathname)
 
     const { data: MyData, isLoading } = useGetMyProfileQuery(
-        {},
+        undefined,
         { skip: !!user || isPublicRoute }  // ← skip on public routes too
     )
 

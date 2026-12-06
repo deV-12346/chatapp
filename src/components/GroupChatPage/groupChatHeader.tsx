@@ -1,6 +1,6 @@
 "use client"
 
-import { TypingInterface } from "@/src/app/chats/group/[id]/page"
+import { TypingInterface } from "@/src/components/GroupChatPage/group"
 import { AVATAR_COLORS } from "@/src/components/chat/types"
 
 interface Props {

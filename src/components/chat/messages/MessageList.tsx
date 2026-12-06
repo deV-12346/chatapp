@@ -296,7 +296,7 @@ function MessageList({
                     {/* media */}
                     {(msg.media?.length ?? 0) > 0 && (
                       <div className="flex flex-col gap-4">
-                        {msg?.media.map((media, index) => (
+                        {msg.media?.map((media, index) => (
                           <div
                             key={media.id || index}
                             className={`

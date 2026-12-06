@@ -11,7 +11,6 @@ import { useDispatch, useSelector } from "react-redux";
 import { AppDispatch, RootState } from "@/src/store";
 import { addUser } from "@/src/store/slices/userSlice";
 import Image from "next/image";
-import google from "../../../public/google-icon-logo-svgrepo-com.svg"
 const loginSchema = z.object({
   email: z.string().email("Invalid Email"),
   password: z
@@ -114,7 +113,7 @@ const Page = () => {
           </button>
           <button type="button"
            className="btn w-full flex justify-center items-center py-2 " onClick={handleGoogleLogin}>
-            <Image src={google} alt="google-img" className="h-7 w-10"/>
+            <Image src="/google-icon-logo-svgrepo-com.svg" alt="google-img" width={40} height={28} className="h-7 w-10"/>
             <h1 className="font-medium">Login With Google</h1>
           </button>
         </form>

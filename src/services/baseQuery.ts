@@ -1,4 +1,5 @@
 import { fetchBaseQuery } from "@reduxjs/toolkit/query"
+import type { BaseQueryFn, FetchArgs, FetchBaseQueryError } from "@reduxjs/toolkit/query"
 import { useDispatch } from "react-redux"
 import { removeUser } from "../store/slices/userSlice"
 import { Dispatch } from "@reduxjs/toolkit"
@@ -7,7 +8,7 @@ export const baseQuery = fetchBaseQuery({
     baseUrl:"http://localhost:5000/v1",
     credentials:"include"
 })
-export const baseQueryWithReAuth = async (arg,api,extraOption) =>{
+export const baseQueryWithReAuth: BaseQueryFn<string | FetchArgs, unknown, FetchBaseQueryError> = async (arg,api,extraOption) =>{
      let result = await baseQuery(arg,api,extraOption)
      if(result.error && result.error.status === 401){
         const refreshResult = await baseQuery({

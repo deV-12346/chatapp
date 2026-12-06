@@ -1,6 +1,6 @@
 "use client"
 
-import { TypingInterface } from "@/src/app/chats/group/[id]/page"
+import { TypingInterface } from "@/src/components/GroupChatPage/group"
 import { formatDateDivider, formatTime } from "@/src/components/chat/types"
 import { GMessage } from "@/src/store/slices/groupSlice"
 import Image from "next/image"

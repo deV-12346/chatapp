@@ -257,7 +257,7 @@ export default function GroupChatPage() {
          memberCount={memberCount}
          showMembers={showMembers}
          setShowMembers={setShowMembers}
-         setShowSidebar={setShowSidebar}
+         onMenuClick={() => setShowSidebar(true)}
          />
         {/* Body */}
         <div className="flex-1 flex overflow-hidden">

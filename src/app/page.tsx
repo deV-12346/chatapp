@@ -47,7 +47,7 @@ const Page = () => {
             <>
              <NotificationMain/>
               <AvatarDemo
-                profilePicture={user?.profile_picture}
+                profilePicture={user?.profile_picture ?? undefined}
                 fName={user?.username?.[0]}
                 avatarBadge={true}
               />
